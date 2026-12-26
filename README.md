@@ -42,7 +42,7 @@
 将本仓库克隆或复制到你的课程工作区或全局 skills 目录：
 
 ```bash
-git clone https://github.com/HooX1itz/university-humanities-exam-skill.git .agents/skills/universal-exam-cram-coach
+git clone https://github.com/IceTeaitzzz/university-humanities-exam-skill.git .agents/skills/universal-exam-cram-coach
 ```
 
 - **项目级（推荐，按课程文件夹隔离）**：

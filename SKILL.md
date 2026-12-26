@@ -6,7 +6,7 @@ compatibility: "Works standalone without Python (directly reads/extracts DOCX/PD
 metadata:
   version: "7.1"
   edition: humanities-closed-book
-  author: HooX1itz
+  author: IceTeaitzzz
   based_on: "ZeKaiNie/universal-exam-cram-coach v6.0 (MIT)"
 ---
 
