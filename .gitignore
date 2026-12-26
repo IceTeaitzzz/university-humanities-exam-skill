@@ -1,0 +1,21 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local study workspaces & private course materials (never commit textbooks)
+.coach/
+*.docx
+*.doc
+*.pdf
+*.pptx
+*.ppt
+~$*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
